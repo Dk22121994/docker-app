@@ -1,0 +1,9 @@
+.venv/
+venv/
+*.png
+.DS_Store
+*.pyc
+.env
+.pkl
+.faiss
+faiss_store_company_policies/
